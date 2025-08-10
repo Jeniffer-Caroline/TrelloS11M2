@@ -4,16 +4,16 @@ import ListaDeInstrumentosCards from './assets/Telas/ListagemDeInstrumentosCards
 
 function App() {
     <div>
+      
       <Router>
 
         <Routes>
-          <Route  />
-          <Route  />
-          <Route  />
+          <Route path="/" element={<ListaDeInstrumentosCards />}/>
+          <Route path="/instrumentos" element={<ListaDeInstrumentosTabela />}/>
         </Routes>
 
       </Router>
-<ListaDeInstrumentosCards/>
+
     </div>
   
 }
