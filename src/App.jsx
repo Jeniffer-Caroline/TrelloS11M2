@@ -1,5 +1,6 @@
 
-import {BrowserRouter as Router, Routes, Route} from 'react-router-dom'
+
+import ListaDeInstrumentosCards from './assets/Telas/ListagemDeInstrumentosCards'
 
 function App() {
     <div>
@@ -12,7 +13,9 @@ function App() {
         </Routes>
 
       </Router>
-
+<ListaDeInstrumentosCards/>
     </div>
   
 }
+
+export default App
